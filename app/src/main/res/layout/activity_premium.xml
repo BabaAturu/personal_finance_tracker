@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background_dark">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- Close Button -->
+        <ImageButton
+            android:id="@+id/btnClosePremium"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:src="@android:drawable/ic_menu_close_clear_cancel"
+            app:tint="@color/text_secondary" />
+
+        <!-- Diamond Icon - Replaced with app_logo to fix linking error -->
+        <ImageView
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:layout_gravity="center"
+            android:layout_marginTop="16dp"
+            android:src="@drawable/app_logo" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginTop="16dp"
+            android:text="GO PREMIUM"
+            android:textColor="@color/white"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:text="Unlock all possibilities"
+            android:textColor="@color/primary_teal"
+            android:textSize="14sp" />
+
+        <!-- Features List -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="32dp"
+            android:orientation="vertical">
+
+            <!-- Feature 1 -->
+            <LinearLayout style="@style/PremiumFeatureItem">
+                <ImageView style="@style/PremiumFeatureIcon" android:src="@android:drawable/ic_menu_manage" app:tint="#BA68C8" />
+                <LinearLayout style="@style/PremiumFeatureTextContainer">
+                    <TextView style="@style/PremiumFeatureTitle" android:text="Customization of Categories" />
+                    <TextView style="@style/PremiumFeatureDesc" android:text="Create your own set of categories with subcategories for income and expenses without restrictions" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Feature 2 -->
+            <LinearLayout style="@style/PremiumFeatureItem">
+                <ImageView style="@style/PremiumFeatureIcon" android:src="@android:drawable/ic_menu_sort_by_size" app:tint="#9575CD" />
+                <LinearLayout style="@style/PremiumFeatureTextContainer">
+                    <TextView style="@style/PremiumFeatureTitle" android:text="Detailed Analytics" />
+                    <TextView style="@style/PremiumFeatureDesc" android:text="Review detailed analytics of income and expenses by category" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Feature 3 -->
+            <LinearLayout style="@style/PremiumFeatureItem">
+                <ImageView style="@style/PremiumFeatureIcon" android:src="@android:drawable/ic_menu_compass" app:tint="#7986CB" />
+                <LinearLayout style="@style/PremiumFeatureTextContainer">
+                    <TextView style="@style/PremiumFeatureTitle" android:text="Category Budgets" />
+                    <TextView style="@style/PremiumFeatureDesc" android:text="Create customized budgets for different categories and don't get in debt!" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Feature 4 -->
+            <LinearLayout style="@style/PremiumFeatureItem">
+                <ImageView style="@style/PremiumFeatureIcon" android:src="@android:drawable/ic_menu_recent_history" app:tint="#4FC3F7" />
+                <LinearLayout style="@style/PremiumFeatureTextContainer">
+                    <TextView style="@style/PremiumFeatureTitle" android:text="No limits for Goals" />
+                    <TextView style="@style/PremiumFeatureDesc" android:text="Create Goals without limits and link them to transactions" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Feature 5 -->
+            <LinearLayout style="@style/PremiumFeatureItem">
+                <ImageView style="@style/PremiumFeatureIcon" android:src="@android:drawable/ic_menu_agenda" app:tint="#4DB6AC" />
+                <LinearLayout style="@style/PremiumFeatureTextContainer">
+                    <TextView style="@style/PremiumFeatureTitle" android:text="No limits for Accounts" />
+                    <TextView style="@style/PremiumFeatureDesc" android:text="Create unlimited number of own accounts for balance management" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Feature 6 -->
+            <LinearLayout style="@style/PremiumFeatureItem">
+                <ImageView style="@style/PremiumFeatureIcon" android:src="@android:drawable/ic_lock_lock" app:tint="#81C784" />
+                <LinearLayout style="@style/PremiumFeatureTextContainer">
+                    <TextView style="@style/PremiumFeatureTitle" android:text="Passcode Protection" />
+                    <TextView style="@style/PremiumFeatureDesc" android:text="Be sure that no one else can see your data by using 4-digits passcode or fingerprint" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Feature 7 -->
+            <LinearLayout style="@style/PremiumFeatureItem">
+                <ImageView style="@style/PremiumFeatureIcon" android:src="@android:drawable/ic_menu_share" app:tint="#DCE775" />
+                <LinearLayout style="@style/PremiumFeatureTextContainer">
+                    <TextView style="@style/PremiumFeatureTitle" android:text="Data export" />
+                    <TextView style="@style/PremiumFeatureDesc" android:text="Export your data to CSV or PDF" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Feature 8 -->
+            <LinearLayout style="@style/PremiumFeatureItem">
+                <ImageView style="@style/PremiumFeatureIcon" android:src="@android:drawable/ic_menu_info_details" app:tint="#FFD54F" />
+                <LinearLayout style="@style/PremiumFeatureTextContainer">
+                    <TextView style="@style/PremiumFeatureTitle" android:text="No Ads" />
+                    <TextView style="@style/PremiumFeatureDesc" android:text="No advertising" />
+                </LinearLayout>
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <!-- Buy Button -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnBuyPremium"
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:layout_marginTop="32dp"
+            android:layout_marginBottom="16dp"
+            android:text="ACTIVATE VIP - ~~$9.99~~ 2.5$ (150 ETB)"
+            android:textColor="@color/white"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            app:backgroundTint="@color/primary_teal"
+            app:cornerRadius="32dp" />
+
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

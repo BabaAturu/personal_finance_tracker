@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark Mode Colors -->
+    <color name="window_background">#121B21</color>
+    <color name="surface_color">#1E2A32</color>
+    <color name="text_primary_color">#E0E0E0</color>
+    <color name="text_secondary_color">#9BA5AD</color>
+</resources>

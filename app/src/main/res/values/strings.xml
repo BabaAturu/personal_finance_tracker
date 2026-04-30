@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Finance Tracker</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_reports">Reports</string>
+    <string name="nav_balance">Balance</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Home Page -->
+    <string name="welcome_back">Welcome Back, %s!</string>
+    <string name="current_balance">Current Balance</string>
+    <string name="income">Income</string>
+    <string name="expense">Expense</string>
+    <string name="recent_transactions">RECENT TRANSACTIONS</string>
+    <string name="no_patterns">No spending patterns yet</string>
+    <string name="no_transactions_hint">Your recent transactions will appear here</string>
+
+    <!-- Financial Tips -->
+    <string name="financial_tips">FINANCIAL TIPS &amp; GUIDES</string>
+    <string name="tip_50_30_20">Do you know the 50/30/20 rule? 50% for needs, 30% for wants, and 20% for savings.</string>
+    <string name="tip_saving">Saving money for emergencies is a guarantee for your future life.</string>
+    <string name="tip_budgeting">Budgeting helps you reduce unnecessary expenses.</string>
+    <string name="tip_investment">Start investing early to grow your money.</string>
+
+    <!-- Localized Ethiopian Context Tips -->
+    <string name="tip_telebirr_save">Did you know you can easily save using Telebirr \"Sanduq\"? It also earns small interest.</string>
+    <string name="tip_mpesa_et">Using M-Pesa for payments can save you time and money. Avoid the queues!</string>
+    <string name="tip_cbe_birr">Use CBE Birr and mobile banking to easily control your expenses and send money without going to the bank.</string>
+    <string name="tip_bank_saving">Interest on savings accounts in Ethiopian banks helps maintain the value of your money over time.</string>
+    <string name="tip_tax_info">Ensuring taxes are paid on any sources of income in Ethiopia is vital for financial health.</string>
+
+    <!-- Financial Health Score -->
+    <string name="financial_health_score">FINANCIAL HEALTH SCORE</string>
+    <string name="health_good">You are in good financial health! You are using it correctly.</string>
+    <string name="health_warning">Reduce your expenses! You are spending over your budget.</string>
+    <string name="health_fair">Good, but track your expenses carefully.</string>
+    <string name="health_no_data">Not enough data to calculate score.</string>
+
+    <!-- Reports Page -->
+    <string name="overview">Overview</string>
+    <string name="daily">Daily</string>
+    <string name="weekly">Weekly</string>
+    <string name="monthly">Monthly</string>
+    <string name="spending_trend">SPENDING TREND</string>
+    <string name="category_allocation">CATEGORY ALLOCATION</string>
+    <string name="top_spending_categories">TOP SPENDING CATEGORIES</string>
+    <string name="no_data_available">No data available</string>
+    <string name="no_transactions_in_period">No transactions recorded in this period</string>
+    <string name="total_spent">Total Spent</string>
+
+    <!-- Balance Page -->
+    <string name="my_accounts">My Accounts</string>
+    <string name="add_account">+ Add Account</string>
+    <string name="clear_history">Clear History</string>
+    <string name="add_category">Add category</string>
+    <string name="no_saved_accounts">No saved Accounts</string>
+    <string name="tap_to_create">Tap to create</string>
+
+    <!-- Profile Page -->
+    <string name="manage_categories">Manage Categories</string>
+    <string name="financial_goals">Financial Goals</string>
+    <string name="debt_tracker">Debt Tracker</string>
+    <string name="export_data">Export Data (CSV/PDF)</string>
+    <string name="finance_stats">FINANCE STATS</string>
+    <string name="transactions">Transactions</string>
+    <string name="accounts">Accounts</string>
+    <string name="active_budgets">Active Budgets</string>
+    <string name="total_assets">Total Assets</string>
+    <string name="total_savings">Total Savings</string>
+    <string name="debt">Debt</string>
+
+    <!-- Recurring Transactions -->
+    <string name="recurring_transactions">Recurring Transactions</string>
+    <string name="add_recurring">Add Recurring</string>
+    <string name="day_of_month">Day of Month</string>
+    <string name="no_recurring_hint">No recurring transactions set yet</string>
+
+    <!-- Settings -->
+    <string name="settings">Settings</string>
+    <string name="language">Language</string>
+    <string name="currency">Currency</string>
+    <string name="dark_mode">Dark Mode</string>
+    <string name="go_premium_vip">Go Premium (VIP)</string>
+    <string name="premium_sub_text">Unlock Cloud Sync, OCR &amp; No Ads</string>
+    <string name="appearance">Appearance</string>
+    <string name="currency_language">Currency &amp; Language</string>
+    <string name="reminders">Reminders</string>
+    <string name="daily_reminder">Daily Reminder</string>
+    <string name="reminder_time">Reminder Time</string>
+    <string name="security_privacy">Security &amp; Privacy</string>
+    <string name="pin_fingerprint">PIN / Fingerprint Lock</string>
+    <string name="hide_main_balance">Hide Main Balance</string>
+    <string name="support_about">Support &amp; About</string>
+    <string name="help_support">Help &amp; Support</string>
+    <string name="about_app">About App</string>
+    <string name="data_management">Data Management</string>
+    <string name="clear_all_data">Clear All Data</string>
+    <string name="currency_updated">Currency updated</string>
+    <string name="clear_all_data_msg">This action cannot be undone. All your transactions and accounts will be permanently deleted. Are you sure?</string>
+    <string name="data_cleared">Data Cleared</string>
+
+    <!-- Common Actions -->
+    <string name="add">Add</string>
+    <string name="save">Save</string>
+    <string name="sure">Sure</string>
+    <string name="cancel">Cancel</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Delete</string>
+    <string name="none">None</string>
+
+    <!-- Entry Sheet / Dialogs -->
+    <string name="add_transaction">Add Transaction</string>
+    <string name="choose_entry_type">Choose Entry Type</string>
+    <string name="set_limit">Set Limit</string>
+    <string name="add_income">Add Income</string>
+    <string name="income_desc">Increases your total balance</string>
+    <string name="add_expense">Add Expense</string>
+    <string name="expense_desc">Adds to your spending charts</string>
+    <string name="set_spending_limit">Set Spending Limit</string>
+    <string name="budget_title_hint">Budget Category/Title</string>
+    <string name="limit_amount_hint">Limit Amount</string>
+    <string name="select_account">Select Account</string>
+    <string name="saved_successfully">Saved Successfully!</string>
+    <string name="error_saving">Error saving</string>
+    <string name="fill_all_fields">Please fill all fields</string>
+    <string name="title">Title</string>
+    <string name="amount">Amount</string>
+    <string name="category">Category</string>
+    <string name="date">Date</string>
+    <string name="choose_account">Choose Account</string>
+    <string name="new_category">New Category</string>
+    <string name="category_name_hint">Category Name</string>
+    <string name="edit_mode_enabled">Edit mode enabled</string>
+
+    <!-- Account Dialog -->
+    <string name="add_new_account">Add new account</string>
+    <string name="name">Name</string>
+    <string name="credit">CREDIT</string>
+    <string name="balance">BALANCE</string>
+    <string name="credit_limit">Credit limit</string>
+    <string name="payment_date_label">Payment date: %s</string>
+    <string name="remind_label">Remind: %s</string>
+    <string name="dont_remind">Don\'t remind</string>
+    <string name="choose_an_icon">Choose an icon</string>
+    <string name="account_type_label">Account type: %s</string>
+    <string name="update_and_sync">Update &amp; Sync</string>
+    <string name="edit_api">Edit %s API</string>
+    <string name="select_currency">Select Currency</string>
+    <string name="select_account_type">Select Account Type</string>
+</resources>

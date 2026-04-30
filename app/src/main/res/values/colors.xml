@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="primary_teal">#00BCD4</color>
+    <color name="accent_yellow">#FFC107</color>
+
+    <!-- Theme dependent colors (Light Mode) -->
+    <color name="window_background">#F5F5F5</color>
+    <color name="surface_color">#FFFFFF</color>
+    <color name="text_primary_color">#212121</color>
+    <color name="text_secondary_color">#757575</color>
+
+    <!-- Legacy mappings to avoid code errors -->
+    <color name="background_dark">@color/window_background</color>
+    <color name="surface_dark">@color/surface_color</color>
+    <color name="text_primary">@color/text_primary_color</color>
+    <color name="text_secondary">@color/text_secondary_color</color>
+
+    <!-- Google UI Colors -->
+    <color name="google_dark_bg">#131314</color>
+    <color name="google_border">#444746</color>
+    <color name="google_blue">#A8C7FA</color>
+    <color name="google_text_grey">#C4C7C5</color>
+
+    <!-- Category Colors -->
+    <color name="cat_food">#F44336</color>
+    <color name="cat_shopping">#E91E63</color>
+    <color name="cat_transport">#2196F3</color>
+    <color name="cat_entertainment">#9C27B0</color>
+    <color name="cat_education">#FFC107</color>
+    <color name="cat_health">#4CAF50</color>
+    <color name="cat_utilities">#795548</color>
+    <color name="cat_travel">#FF9800</color>
+    <color name="cat_other">#607D8B</color>
+
+    <!-- Legacy category names for compatibility -->
+    <color name="cat_cafe">@color/cat_food</color>
+    <color name="cat_clothing">@color/cat_shopping</color>
+    <color name="cat_car">@color/cat_transport</color>
+    <color name="cat_travelling">@color/cat_travel</color>
+    <color name="cat_home">@color/cat_health</color>
+</resources>

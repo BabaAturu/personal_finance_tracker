@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">የፋይናንስ መከታተያ</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">መነሻ</string>
+    <string name="nav_reports">ሪፖርቶች</string>
+    <string name="nav_balance">ሒሳብ</string>
+    <string name="nav_profile">መገለጫ</string>
+
+    <!-- Home Page -->
+    <string name="welcome_back">እንኳን ደህና መጡ፣ %1$s!</string>
+    <string name="current_balance">አጠቃላይ ቀሪ ሒሳብ</string>
+    <string name="income">ገቢ</string>
+    <string name="expense">ወጪ</string>
+    <string name="recent_transactions">የቅርብ ጊዜ እንቅስቃሴዎች</string>
+    <string name="no_patterns">ምንም የወጪ ልምድ አልተመዘገበም</string>
+    <string name="no_transactions_hint">የቅርብ ጊዜ የገንዘብ እንቅስቃሴዎችዎ እዚህ ይታያሉ</string>
+
+    <!-- Financial Tips -->
+    <string name="financial_tips">የፋይናንስ ምክሮች እና መመሪያዎች</string>
+    <string name="tip_50_30_20">የ 50/30/20 ደንብን ያውቃሉ? 50% ለፍላጎቶች፣ 30% ለምኞቶች፣ እና 20% ለቁጠባ።</string>
+    <string name="tip_saving">ለድንገተኛ አደጋዎች ገንዘብ መቆጠብ ለወደፊት ህይወትዎ ዋስትና ነው።</string>
+    <string name="tip_budgeting">በጀት ማቀድ አላስፈላጊ ወጪዎችን ለመቀነስ ይረዳል።</string>
+    <string name="tip_investment">ገንዘብዎን ለማሳደግ ቀድመው ኢንቨስት ማድረግ ይጀምሩ።</string>
+
+    <!-- Localized Ethiopian Context Tips -->
+    <string name="tip_telebirr_save">በቴሌብር \"ሳንዱቅ\" በቀላሉ መቆጠብ እንደሚችሉ ያውቃሉ? አነስተኛ ወለድም ያስገኛል።</string>
+    <string name="tip_mpesa_et">ኤም-ፔሳን ለክፍያ መጠቀም ጊዜዎን እና ገንዘብዎን ይቆጥባል። ሰለባዎችን ያስወግዱ!</string>
+    <string name="tip_cbe_birr">ወደ ባንክ ሳይሄዱ ወጪዎን በቀላሉ ለመቆጣጠር እና ገንዘብ ለመላክ ሲቢኢ ብርን እና የሞባይል ባንክን ይጠቀሙ።</string>
+    <string name="tip_bank_saving">በኢትዮጵያ ባንኮች ውስጥ የሚገኝ የቁጠባ ሒሳብ ወለድ የገንዘብዎን ዋጋ በጊዜ ሂደት ለመጠበቅ ይረዳል።</string>
+    <string name="tip_tax_info">በማንኛውም የገቢ ምንጮች ላይ ግብር መከፈሉን ማረጋገጥ ለፋይናንስ ጤንነት ወሳኝ ነው።</string>
+
+    <!-- Financial Health Score -->
+    <string name="financial_health_score">የፋይናንስ ጤና ነጥብ</string>
+    <string name="health_good">በጥሩ የፋይናንስ ጤንነት ላይ ነዎት! በትክክል እየተጠቀሙ ነው።</string>
+    <string name="health_warning">ወጪዎን ይቀንሱ! ከበጀትዎ በላይ እያወጡ ነው።</string>
+    <string name="health_fair">ጥሩ ነው፣ ነገር ግን ወጪዎን በጥንቃቄ ይከታተሉ።</string>
+    <string name="health_no_data">ነጥቡን ለማስላት በቂ መረጃ የለም።</string>
+
+    <!-- Recurring Transactions -->
+    <string name="recurring_transactions">ተደጋጋሚ እንቅስቃሴዎች</string>
+    <string name="add_recurring">ተደጋጋሚ ጨምር</string>
+    <string name="day_of_month">የወሩ ቀን</string>
+    <string name="no_recurring_hint">ምንም ተደጋጋሚ እንቅስቃሴ አልተዘጋጀም</string>
+
+    <!-- Reports Page -->
+    <string name="overview">አጠቃላይ እይታ</string>
+    <string name="daily">ዕለታዊ</string>
+    <string name="weekly">ሳምንታዊ</string>
+    <string name="monthly">ወርሃዊ</string>
+    <string name="spending_trend">የወጪ ሁኔታ</string>
+    <string name="category_allocation">የምድብ ድልድል</string>
+    <string name="top_spending_categories">ከፍተኛ ወጪ የተደረገባቸው ምድቦች</string>
+    <string name="no_data_available">ምንም መረጃ የለም</string>
+    <string name="no_transactions_in_period">በዚህ ጊዜ ውስጥ ምንም እንቅስቃሴ አልተመዘገበም</string>
+    <string name="total_spent">አጠቃላይ የወጣ</string>
+
+    <!-- Balance Page -->
+    <string name="my_accounts">የእኔ አካውንቶች</string>
+    <string name="add_account">+ አካውንት ጨምር</string>
+    <string name="clear_history">ታሪክ አጥፋ</string>
+    <string name="add_category">ምድብ ጨምር</string>
+    <string name="no_saved_accounts">ምንም የተቀመጠ አካውንት የለም</string>
+    <string name="tap_to_create">ለመፍጠር ይጫኑ</string>
+
+    <!-- Profile Page -->
+    <string name="manage_categories">ምድቦችን አስተዳድር</string>
+    <string name="financial_goals">የፋይናንስ ግቦች</string>
+    <string name="debt_tracker">የዕዳ መከታተያ</string>
+    <string name="export_data">መረጃን ላክ (CSV/PDF)</string>
+    <string name="finance_stats">የፋይናንስ ስታቲስቲክስ</string>
+    <string name="transactions">እንቅስቃሴዎች</string>
+    <string name="accounts">አካውንቶች</string>
+    <string name="active_budgets">ንቁ በጀቶች</string>
+    <string name="total_assets">ጠቅላላ ንብረት</string>
+    <string name="total_savings">ጠቅላላ ቁጠባ</string>
+    <string name="debt">ዕዳ</string>
+
+    <!-- Settings -->
+    <string name="settings">ቅንብሮች</string>
+    <string name="language">ቋንቋ</string>
+    <string name="currency">ምንዛሬ</string>
+    <string name="dark_mode">ጨለማ ሁነታ</string>
+    <string name="go_premium_vip">ወደ ፕሪሚየም ይለፉ (VIP)</string>
+    <string name="premium_sub_text">ክላውድ ሲንክን፣ OCR እና ያለ ማስታወቂያ ይጠቀሙ</string>
+    <string name="appearance">ገጽታ</string>
+    <string name="currency_language">ምንዛሬ እና ቋንቋ</string>
+    <string name="reminders">ማስታወሻዎች</string>
+    <string name="daily_reminder">የዕለት ተዕለት ማስታወሻ</string>
+    <string name="reminder_time">የማስታወሻ ሰዓት</string>
+    <string name="security_privacy">ደህንነት እና ግላዊነት</string>
+    <string name="pin_fingerprint">ፒን / የጣት አሻራ መቆለፊያ</string>
+    <string name="hide_main_balance">ዋናውን ቀሪ ሒሳብ ደብቅ</string>
+    <string name="support_about">ድጋፍ እና ስለ መተግበሪያው</string>
+    <string name="help_support">እርዳታ እና ድጋፍ</string>
+    <string name="about_app">ስለ መተግበሪያው</string>
+    <string name="data_management">የመረጃ አያያዝ</string>
+    <string name="clear_all_data">ሁሉንም መረጃ አጥፋ</string>
+    <string name="currency_updated">ምንዛሬ ተቀይሯል</string>
+    <string name="clear_all_data_msg">ይህ ድርጊት ሊመለስ አይችልም። ሁሉም እንቅስቃሴዎችዎ እና አካውንቶችዎ በቋሚነት ይጠፋሉ። እርግጠኛ ነዎት?</string>
+    <string name="data_cleared">መረጃ ተሰርዟል</string>
+
+    <!-- Common Actions -->
+    <string name="add">ጨምር</string>
+    <string name="save">አስቀምጥ</string>
+    <string name="sure">እርግጠኛ ነኝ</string>
+    <string name="cancel">ተው</string>
+    <string name="edit">አስተካክል</string>
+    <string name="delete">ሰርዝ</string>
+    <string name="none">ምንም</string>
+
+    <!-- Entry Sheet / Dialogs -->
+    <string name="add_transaction">እንቅስቃሴ ጨምር</string>
+    <string name="choose_entry_type">ዓይነት ይምረጡ</string>
+    <string name="set_limit">ገደብ አስቀምጥ</string>
+    <string name="add_income">ገቢ ጨምር</string>
+    <string name="income_desc">አጠቃላይ ቀሪ ሒሳብዎን ይጨምራል</string>
+    <string name="add_expense">ወጪ ጨምር</string>
+    <string name="expense_desc">ወደ ወጪ ገበታዎችዎ ይታከላል</string>
+    <string name="set_spending_limit">የወጪ ገደብ አስቀምጥ</string>
+    <string name="budget_title_hint">የበጀት ምድብ/ርዕስ</string>
+    <string name="limit_amount_hint">የገደብ መጠን</string>
+    <string name="select_account">አካውንት ይምረጡ</string>
+    <string name="saved_successfully">በተሳካ ሁኔታ ተቀምጧል!</string>
+    <string name="error_saving">በማስቀመጥ ላይ ስህተት ተፈጥሯል</string>
+    <string name="fill_all_fields">እባክዎ ሁሉንም ክፍሎች ይሙሉ</string>
+    <string name="title">ርዕስ</string>
+    <string name="amount">መጠን</string>
+    <string name="category">ምድብ</string>
+    <string name="date">ቀን</string>
+    <string name="choose_account">አካውንት ይምረጡ</string>
+
+    <!-- Account Dialog -->
+    <string name="add_new_account">አዲስ አካውንት ጨምር</string>
+    <string name="name">ስም</string>
+    <string name="credit">ክሬዲት</string>
+    <string name="balance">ቀሪ ሒሳብ</string>
+    <string name="credit_limit">የክሬዲት ገደብ</string>
+    <string name="payment_date_label">የክፍያ ቀን: %s</string>
+    <string name="remind_label">አስታውስ: %s</string>
+    <string name="dont_remind">አታስታውስ</string>
+    <string name="choose_an_icon">አይኮን ይምረጡ</string>
+    <string name="account_type_label">የአካውንት ዓይነት: %s</string>
+    <string name="update_and_sync">አዘምን እና አመሳስል</string>
+    <string name="edit_api">አስተካክል %s API</string>
+    <string name="select_currency">ምንዛሬ ይምረጡ</string>
+    <string name="select_account_type">የአካውንት ዓይነት ይምረጡ</string>
+</resources>

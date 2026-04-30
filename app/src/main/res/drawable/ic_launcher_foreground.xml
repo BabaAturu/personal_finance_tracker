@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- መላውን ምስል በንጹህ ዳራ ላይ አሳድገን እናስቀምጠዋለን -->
+    <group
+        android:translateX="14"
+        android:translateY="14"
+        android:scaleX="0.75"
+        android:scaleY="0.75">
+        <path
+            android:fillColor="#00BCD4"
+            android:pathData="M15,50 L93,50 L93,60 L15,60 Z" />
+        <!-- እዚህ ጋር ያንተን አርማ (app_logo) የሚመስል ቅርጽ እንሰራለን -->
+        <path
+            android:fillColor="#00BCD4"
+            android:pathData="M54,20 L84,50 L54,80 L24,50 Z" />
+    </group>
+</vector>
